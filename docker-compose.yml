@@ -71,7 +71,7 @@ services:
     ports:
       - "9200:9200"   # 👈 THIS LINE WAS MISSING
     restart: always
-  
+
 
   kibana:
     image: docker.elastic.co/kibana/kibana:8.11.1
